@@ -579,15 +579,15 @@
     // ---------- COMPLETE MENU WITH EXACT PRICES AND WORKING IMAGES ----------
     // All items added as requested, with appropriate images (real placeholder + descriptive Unsplash images)
     let menuData = {
-        "معجنات": [
-            { id: "p1", name: "كعكة", price: 120, desc: "كعكة هشة بالجبنة", image: "https://img-global.cpcdn.com/recipes/d0d6e1b1373273d6/1200x630cq70/photo.jpg" },
-            { id: "p2", name: "أريش", price: 120, desc: "عجينة هشة بحشوة الأريش اللذيذة", image: "https://images.unsplash.com/photo-1506354666786-959d6d308f1d?w=400&h=250&fit=crop" },
-            { id: "p3", name: "لحمي", price: 150, desc: "لحم مفروم ببهارات خاصة", image: "https://malayachts.ae/wp-content/uploads/2023/03/Manousheh.jpg" },
-            { id: "p4", name: "زعتر", price: 50, desc: "زعتر بلدي مع سمسم وزيت زيتون", image: "https://thfvnext.bing.com/th/id/OIP.-wszKce7zMUB32VD5sfCVQHaHa?w=190&h=190&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
-            { id: "p5", name: "زعتر بخضرة", price: 100, desc: "زعتر مع خضار طازجة", image: "https://thfvnext.bing.com/th/id/OIP.qlUwTpFkyXgjmzNot1IivgHaHa?w=190&h=190&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
-            { id: "p6", name: "بيتزا", price: 400, desc: "بيتزا عائلية بجبنة وصلصة طازجة", image: "https://thfvnext.bing.com/th/id/OIP.0SoZfHjZeMgCp8J_2FWoAQHaEO?w=278&h=180&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
-            { id: "p7", name: "جبنة", price: 120, desc: "جبنة طازجة مع زيت الزيتون", image: "https://images.unsplash.com/photo-1627662055785-1d43e3a157f2?w=400&h=250&fit=crop" }
-        ],
+     "معجنات": [
+    { id: "p1", name: "كعكة", price: 100, desc: "كعكة هشة بالجبنة الدايبة", image: "https://img-global.cpcdn.com/recipes/d0d6e1b1373273d6/1200x630cq70/photo.jpg" },
+    { id: "p2", name: "أريش", price: 100, desc: "عجينة هشة بحشوة الأريش الطازجة", image: "https://www.cookly.me/magazine/wp-content/uploads/2023/01/Manoushe-1024x1024.jpg" },
+    { id: "p3", name: "لحمة", price: 150, desc: "لحم مفروم ببهارات خاصة وخضرة طازجة", image: "https://malayachts.ae/wp-content/uploads/2023/03/Manousheh.jpg" },
+    { id: "p4", name: "زعتر", price: 60, desc: "زعتر بلدي مع سمسم وزيت زيتون", image: "https://thfvnext.bing.com/th/id/OIP.-wszKce7zMUB32VD5sfCVQHaHa?w=190&h=190&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
+    { id: "p5", name: "زعتر بخضرة", price: 80, desc: "زعتر بلدي مع خضرة طازجة", image: "https://thfvnext.bing.com/th/id/OIP.qlUwTpFkyXgjmzNot1IivgHaHa?w=190&h=190&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
+    { id: "p6", name: "بيتزا", price: 400, desc: "بيتزا بجبنة دايبة وصلصة طازجة", image: "https://thfvnext.bing.com/th/id/OIP.0SoZfHjZeMgCp8J_2FWoAQHaEO?w=278&h=180&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
+    { id: "p7", name: "جبنة", price: 100, desc: "منقوشة جبنة عكاوي دايبة عالفرن", image: "https://pantryhand.com/photos/akkawi-cheese-manoushe-960.webp" }
+],
         "سندويشات": [
             { id: "s1", name: "فلافل", price: 100, desc: "سندويش فلافل مقرمش مع خضار", image: "https://thfvnext.bing.com/th/id/OIP.e_9DrTJRIR7WazFL5jKdgwHaEb?w=275&h=180&c=7&r=0&o=7&cb=thfvnext&pid=1.7&rm=3" },
 { 
@@ -637,9 +637,9 @@
     }
 
     // Storage functions
-    function saveMenu() { localStorage.setItem('jamalMenuFull', JSON.stringify(menuData)); }
-    function loadMenu() {
-        const stored = localStorage.getItem('jamalMenuFull');
+ function saveMenu() { localStorage.setItem('jamalMenuFullV2', JSON.stringify(menuData)); }
+function loadMenu() {
+    const stored = localStorage.getItem('jamalMenuFullV2');
         if (stored) menuData = JSON.parse(stored);
         else saveMenu();
     }
